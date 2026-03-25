@@ -1,7 +1,6 @@
 # computer-vision-color_detection
-I have used python with opencv for vision to detect only red as a friendly level
-import cv2
-import numpy as np
+I have used python with opencv for vision to detect only red color as a friendly level
+
 
 cap = cv2.VideoCapture(0)
 
